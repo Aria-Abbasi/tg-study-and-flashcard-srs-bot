@@ -1,0 +1,34 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Databases and generated data
+*.db
+*.sqlite3
+data/
+*.png
+
+# Node tooling (not used by the bot, kept for editor integrations)
+node_modules/
+
+# Build artefacts
+dist/
+build/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
